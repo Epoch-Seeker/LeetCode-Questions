@@ -307,6 +307,7 @@ This repo contains all the leetcode questions that i solved until
 | [0875-koko-eating-bananas](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1201-ugly-number-iii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -479,6 +480,7 @@ This repo contains all the leetcode questions that i solved until
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0628-maximum-product-of-three-numbers) |
+| [1201-ugly-number-iii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1903-largest-odd-number-in-string](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1903-largest-odd-number-in-string) |
@@ -809,6 +811,7 @@ This repo contains all the leetcode questions that i solved until
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Counting Sort
@@ -862,6 +865,7 @@ This repo contains all the leetcode questions that i solved until
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Meet in the Middle
 |  |
@@ -919,10 +923,12 @@ This repo contains all the leetcode questions that i solved until
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0149-max-points-on-a-line) |
+| [1201-ugly-number-iii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0149-max-points-on-a-line) |
+| [1201-ugly-number-iii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
 ## Iterator
 |  |
 | ------- |
@@ -979,4 +985,12 @@ This repo contains all the leetcode questions that i solved until
 | ------- |
 | [0175-combine-two-tables](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0176-second-highest-salary) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
