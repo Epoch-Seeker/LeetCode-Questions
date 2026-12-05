@@ -96,6 +96,7 @@ This repo contains all the leetcode questions that i solved until
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Design
 |  |
 | ------- |
@@ -452,6 +453,7 @@ This repo contains all the leetcode questions that i solved until
 | [0876-middle-of-the-linked-list](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Monotonic Stack
 |  |
 | ------- |
