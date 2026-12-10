@@ -11,6 +11,7 @@ public:
             int idx = mp[t[0]];
             nums[idx] = t[1];
             mp[t[1]] = idx;
+            mp.erase(t[0]);
         }
 
         return nums;
