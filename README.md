@@ -91,6 +91,7 @@ This repo contains all the leetcode questions that i solved until
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1903-largest-odd-number-in-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -225,6 +226,7 @@ This repo contains all the leetcode questions that i solved until
 | [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
 | [1882-process-tasks-using-servers](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1882-process-tasks-using-servers) |
 | [1901-find-a-peak-element-ii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1901-find-a-peak-element-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1992-find-all-groups-of-farmland) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
@@ -474,6 +476,7 @@ This repo contains all the leetcode questions that i solved until
 | [0455-assign-cookies](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/3983-subsequence-after-one-replacement) |
