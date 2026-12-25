@@ -516,6 +516,7 @@ This repo contains all the leetcode questions that i solved until
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -582,6 +583,7 @@ This repo contains all the leetcode questions that i solved until
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0449-serialize-and-deserialize-bst) |
 | [0547-number-of-provinces](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0797-all-paths-from-source-to-target) |
@@ -620,6 +622,7 @@ This repo contains all the leetcode questions that i solved until
 | [0449-serialize-and-deserialize-bst](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0449-serialize-and-deserialize-bst) |
 | [0542-01-matrix](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0797-all-paths-from-source-to-target) |
@@ -730,6 +733,7 @@ This repo contains all the leetcode questions that i solved until
 | [0090-subsets-ii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0090-subsets-ii) |
 | [0187-repeated-dna-sequences](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0187-repeated-dna-sequences) |
 | [0371-sum-of-two-integers](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Epoch-Seeker/LeetCode-Questions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
